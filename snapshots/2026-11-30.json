@@ -1,0 +1,86 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T14:08:04.624894+00:00",
+ "prs": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
+   "number": 299,
+   "title": "feat: Allow highlight marks in sanitized authoring content Allow the <mark> tag (style, data-color) in the authoring HTML sanitizer so text highlights survive save. Add a regression test.",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0/pull/299",
+   "author": "vignesh-9860",
+   "base": "Feature/XP-I4325",
+   "head_sha": "1c2577c92378da15171317ddcc4f591d2b084296",
+   "created_at": "2026-11-19T05:30:35Z",
+   "age_days": 11.36,
+   "waiting_days": 0.92,
+   "first_review_at": "2026-11-19T05:38:10Z",
+   "last_review_at": "2026-11-29T16:01:26Z",
+   "your_last_review_at": "2026-11-29T16:01:26Z",
+   "your_last_review_sha": "774bcbecf44edccf26c6bb4413aa1d219e6623d9",
+   "reviewers": [
+    "timmapuramreddy",
+    "ajk-2409"
+   ],
+   "yours": true,
+   "ci": "none",
+   "additions": 4004,
+   "deletions": 120,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": true
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0",
+   "number": 382,
+   "title": "[XP-I4323 -> v3-develop] (BUG - Student Reports \u2013 The student progress panel has two Close buttons that do the same thing)",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0/pull/382",
+   "author": "vignesh-9860",
+   "base": "v3-develop",
+   "head_sha": "57f8f3fb42c1fb1031c5eadcd9de09b84661b55f",
+   "created_at": "2026-11-19T06:40:30Z",
+   "age_days": 11.31,
+   "waiting_days": 11.31,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "ajk-2409"
+   ],
+   "yours": false,
+   "ci": "failure",
+   "additions": 0,
+   "deletions": 6,
+   "mergeable": true,
+   "bucket": "escalate",
+   "you_queue": false
+  }
+ ],
+ "resolved": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0",
+   "number": 380,
+   "resolution": "merged",
+   "merged_at": "2026-11-30T06:22:45Z",
+   "closed_at": "2026-11-30T06:22:45Z",
+   "created_at": "2026-11-19T05:44:52Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 708,
+   "resolution": "merged",
+   "merged_at": "2026-11-30T05:35:13Z",
+   "closed_at": "2026-11-30T05:35:13Z",
+   "created_at": "2026-11-27T04:58:41Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 707,
+   "resolution": "merged",
+   "merged_at": "2026-11-30T05:35:44Z",
+   "closed_at": "2026-11-30T05:35:44Z",
+   "created_at": "2026-11-27T04:43:17Z"
+  }
+ ],
+ "errors": false
+}
