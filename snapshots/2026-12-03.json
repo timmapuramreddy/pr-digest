@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T02:50:14.618234+00:00",
+ "prs": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 712,
+   "title": "[TIQ-I2078 \u2192 release/qa] fix: Retry device question fetch on a stale or empty response",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-frontend/pull/712",
+   "author": "ajk-2409",
+   "base": "release/qa",
+   "head_sha": "30f9b59b0960abb1931762e71e71f20a7f562b5b",
+   "created_at": "2026-12-01T06:09:21Z",
+   "age_days": 1.86,
+   "waiting_days": 1.86,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "strat0-s"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 145,
+   "deletions": 12,
+   "mergeable": true,
+   "bucket": "warm",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 711,
+   "title": "[TIQ-I2078 \u2192 release/dev] fix: Retry device question fetch on a stale or empty response",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-frontend/pull/711",
+   "author": "ajk-2409",
+   "base": "release/dev",
+   "head_sha": "23e7145b71e66acf1a1c522f85a9e2887a7863e9",
+   "created_at": "2026-12-01T06:05:31Z",
+   "age_days": 1.86,
+   "waiting_days": 1.86,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "strat0-s"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 145,
+   "deletions": 12,
+   "mergeable": true,
+   "bucket": "warm",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 351,
+   "title": "[TIQ-I2046 \u2192 release/qa] fix: Show results and the reason for a session that ended automatically",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-mobile/pull/351",
+   "author": "ajk-2409",
+   "base": "release/qa",
+   "head_sha": "62cfa77e7fcd453ce51b0efd707ff66edac9f9c8",
+   "created_at": "2026-12-01T12:06:51Z",
+   "age_days": 1.61,
+   "waiting_days": 1.61,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "strat0-s"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 994,
+   "deletions": 120,
+   "mergeable": true,
+   "bucket": "warm",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 350,
+   "title": "[TIQ-I2046 \u2192 release/dev] fix: Show results and the reason for a session that ended automatically",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-mobile/pull/350",
+   "author": "ajk-2409",
+   "base": "release/dev",
+   "head_sha": "22575423bb17042a94265e3d96dedd8055215826",
+   "created_at": "2026-12-01T12:05:59Z",
+   "age_days": 1.61,
+   "waiting_days": 1.61,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "strat0-s"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 994,
+   "deletions": 120,
+   "mergeable": true,
+   "bucket": "warm",
+   "you_queue": false
+  }
+ ],
+ "resolved": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0",
+   "number": 394,
+   "resolution": "merged",
+   "merged_at": "2026-12-02T04:43:06Z",
+   "closed_at": "2026-12-02T04:43:06Z",
+   "created_at": "2026-12-01T09:52:03Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 689,
+   "resolution": "merged",
+   "merged_at": "2026-12-01T21:47:06Z",
+   "closed_at": "2026-12-01T21:47:06Z",
+   "created_at": "2026-12-01T17:17:49Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 688,
+   "resolution": "merged",
+   "merged_at": "2026-12-02T03:56:49Z",
+   "closed_at": "2026-12-02T03:56:49Z",
+   "created_at": "2026-12-01T10:41:01Z"
+  }
+ ],
+ "errors": false
+}
