@@ -1,26 +1,46 @@
 {
  "prs": [
   {
-   "key": "Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0#401",
+   "key": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0#306",
    "bucket": "fresh",
-   "you_queue": true
+   "you_queue": false
   },
   {
-   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend#693",
+   "key": "Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0#404",
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "key": "Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0#403",
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "key": "Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0#402",
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "key": "Scikraft-Edu-Engg-Design/xperimentor-frontend-v3.0#401",
+   "bucket": "warm",
+   "you_queue": false
+  },
+  {
+   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend#694",
    "bucket": "fresh",
    "you_queue": false
   },
   {
    "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend#712",
-   "bucket": "warm",
+   "bucket": "stale",
    "you_queue": false
   },
   {
    "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend#711",
-   "bucket": "warm",
+   "bucket": "stale",
    "you_queue": false
   }
  ],
  "errors": false,
- "sent_at": "2026-12-04T04:39:31.002905+00:00"
+ "sent_at": "2026-12-04T14:02:05.642601+00:00"
 }
