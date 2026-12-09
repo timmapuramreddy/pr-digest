@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T17:08:33.294549+00:00",
+ "prs": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 742,
+   "title": "[TIQ-I2178 \u2192 release/dev] feat: Show Rating and Open text responses on the teacher web screens",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-frontend/pull/742",
+   "author": "strat0-s",
+   "base": "release/dev",
+   "head_sha": "71dc3d2352684db6d7ee68d05646d6aaf3498391",
+   "created_at": "2026-12-09T11:37:49Z",
+   "age_days": 0.23,
+   "waiting_days": 0.0,
+   "first_review_at": "2026-12-09T11:44:51Z",
+   "last_review_at": "2026-12-09T17:08:21Z",
+   "your_last_review_at": "2026-12-09T17:08:21Z",
+   "your_last_review_sha": "71dc3d2352684db6d7ee68d05646d6aaf3498391",
+   "reviewers": [],
+   "yours": false,
+   "ci": "success",
+   "additions": 2183,
+   "deletions": 297,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 366,
+   "title": "[TIQ-I2179 \u2192 release/dev] feat: Rating and Open text questions on the live quiz screen and the cast",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-mobile/pull/366",
+   "author": "strat0-s",
+   "base": "release/dev",
+   "head_sha": "1ef1bfe7a40260a9940679f9515d78c44f5826a9",
+   "created_at": "2026-12-09T15:32:37Z",
+   "age_days": 0.07,
+   "waiting_days": 0.07,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "ajk-2409"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 2447,
+   "deletions": 53,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  }
+ ],
+ "resolved": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
+   "number": 314,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T06:22:23Z",
+   "closed_at": "2026-12-09T06:22:23Z",
+   "created_at": "2026-12-08T14:35:36Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
+   "number": 313,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T16:49:01Z",
+   "closed_at": "2026-12-09T16:49:01Z",
+   "created_at": "2026-12-08T10:51:07Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 719,
+   "resolution": "merged",
+   "merged_at": "2026-12-08T17:04:48Z",
+   "closed_at": "2026-12-08T17:04:48Z",
+   "created_at": "2026-12-08T14:14:04Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 728,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T04:42:13Z",
+   "closed_at": "2026-12-09T04:42:13Z",
+   "created_at": "2026-12-08T12:16:39Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 727,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T04:39:13Z",
+   "closed_at": "2026-12-09T04:39:13Z",
+   "created_at": "2026-12-08T12:05:19Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 726,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T05:32:41Z",
+   "closed_at": "2026-12-09T05:32:41Z",
+   "created_at": "2026-12-08T11:52:49Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 725,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T05:05:30Z",
+   "closed_at": "2026-12-09T05:05:30Z",
+   "created_at": "2026-12-08T11:43:05Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 724,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T04:34:37Z",
+   "closed_at": "2026-12-09T04:34:37Z",
+   "created_at": "2026-12-08T11:12:08Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 361,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T04:11:32Z",
+   "closed_at": "2026-12-09T04:11:32Z",
+   "created_at": "2026-12-08T12:17:45Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 359,
+   "resolution": "merged",
+   "merged_at": "2026-12-09T04:33:45Z",
+   "closed_at": "2026-12-09T04:33:45Z",
+   "created_at": "2026-12-08T11:12:03Z"
+  }
+ ],
+ "errors": false
+}
