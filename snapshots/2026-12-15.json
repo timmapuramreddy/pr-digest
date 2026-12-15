@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T23:34:18.046830+00:00",
+ "prs": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 753,
+   "title": "[TIQ-I2304 \u2192 release/dev] fix: Show rating colours and open-text card on join results",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-frontend/pull/753",
+   "author": "strat0-s",
+   "base": "release/dev",
+   "head_sha": "64f22498deb5941d3ceec2ef106936fa0b35ab96",
+   "created_at": "2026-12-15T08:03:06Z",
+   "age_days": 0.65,
+   "waiting_days": 0.65,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "ajk-2409"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 130,
+   "deletions": 23,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 371,
+   "title": "[TIQ-I2300 \u2192 release/qa] feat: Choose answer settings at device session start",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-mobile/pull/371",
+   "author": "strat0-s",
+   "base": "release/qa",
+   "head_sha": "02ebb7fcaf58521ec711d2868628a2a618a2d75b",
+   "created_at": "2026-12-15T04:46:19Z",
+   "age_days": 0.78,
+   "waiting_days": 0.78,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "ajk-2409"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 197,
+   "deletions": 51,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  }
+ ],
+ "resolved": [],
+ "errors": false
+}
