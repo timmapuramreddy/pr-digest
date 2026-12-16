@@ -1,16 +1,26 @@
 {
  "prs": [
   {
-   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend#753",
+   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend#760",
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend#759",
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend#755",
    "bucket": "fresh",
    "you_queue": false
   },
   {
    "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile#371",
-   "bucket": "fresh",
+   "bucket": "warm",
    "you_queue": false
   }
  ],
  "errors": false,
- "sent_at": "2026-12-15T23:34:18.046830+00:00"
+ "sent_at": "2026-12-16T14:41:27.410552+00:00"
 }
