@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T10:58:56.087715+00:00",
+ "generated_at": "2026-12-21T20:22:05.771906+00:00",
  "prs": [
   {
    "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
@@ -11,8 +11,8 @@
    "base": "release-qa",
    "head_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
    "created_at": "2026-12-01T07:26:10Z",
-   "age_days": 20.15,
-   "waiting_days": 11.12,
+   "age_days": 20.54,
+   "waiting_days": 11.51,
    "first_review_at": "2026-12-05T07:59:14Z",
    "last_review_at": "2026-12-10T08:10:28Z",
    "your_last_review_at": "2026-12-10T08:10:28Z",
@@ -37,8 +37,8 @@
    "base": "Bugfix/XP-I4325-review-fixes",
    "head_sha": "d84f67befc195ad16a39f315a02a6af9dca4a9b7",
    "created_at": "2026-12-17T09:57:01Z",
-   "age_days": 4.04,
-   "waiting_days": 3.98,
+   "age_days": 4.43,
+   "waiting_days": 4.37,
    "first_review_at": "2026-12-17T10:07:03Z",
    "last_review_at": "2026-12-17T11:28:50Z",
    "your_last_review_at": "2026-12-17T11:28:50Z",
