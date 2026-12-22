@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T10:36:31.704272+00:00",
+ "generated_at": "2026-12-22T18:05:22.571150+00:00",
  "prs": [
   {
    "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
@@ -11,8 +11,8 @@
    "base": "release-qa",
    "head_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
    "created_at": "2026-12-01T07:26:10Z",
-   "age_days": 21.13,
-   "waiting_days": 12.1,
+   "age_days": 21.44,
+   "waiting_days": 12.41,
    "first_review_at": "2026-12-05T07:59:14Z",
    "last_review_at": "2026-12-10T08:10:28Z",
    "your_last_review_at": "2026-12-10T08:10:28Z",
@@ -26,6 +26,58 @@
    "deletions": 573,
    "mergeable": true,
    "bucket": "escalate",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 763,
+   "title": "TIQ-I2354: fix the flaky Firebase lock test",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-backend/pull/763",
+   "author": "timmapuramreddy",
+   "base": "develop",
+   "head_sha": "ac53a2681d54d389ed18b9b0f67bce148e1779f9",
+   "created_at": "2026-12-22T17:58:39Z",
+   "age_days": 0.0,
+   "waiting_days": 0.0,
+   "first_review_at": "2026-12-22T18:02:55Z",
+   "last_review_at": "2026-12-22T18:02:55Z",
+   "your_last_review_at": "2026-12-22T18:02:55Z",
+   "your_last_review_sha": "ac53a2681d54d389ed18b9b0f67bce148e1779f9",
+   "reviewers": [
+    "scikraft-eed"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 18,
+   "deletions": 0,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 762,
+   "title": "TIQ-I2353: sync a member's phone when their hierarchy place changes",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-backend/pull/762",
+   "author": "timmapuramreddy",
+   "base": "develop",
+   "head_sha": "970f9e01d17756b3237099209bf02efd9af37c34",
+   "created_at": "2026-12-22T17:49:50Z",
+   "age_days": 0.01,
+   "waiting_days": 0.01,
+   "first_review_at": "2026-12-22T17:56:40Z",
+   "last_review_at": "2026-12-22T17:56:40Z",
+   "your_last_review_at": "2026-12-22T17:56:40Z",
+   "your_last_review_sha": "970f9e01d17756b3237099209bf02efd9af37c34",
+   "reviewers": [
+    "scikraft-eed"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 596,
+   "deletions": 0,
+   "mergeable": true,
+   "bucket": "fresh",
    "you_queue": false
   }
  ],
