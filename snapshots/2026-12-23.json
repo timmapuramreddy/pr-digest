@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T10:37:07.844956+00:00",
+ "prs": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
+   "number": 305,
+   "title": "[Release \u2192 release-qa] chore: Promote release-dev to release-qa",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0/pull/305",
+   "author": "vignesh-9860",
+   "base": "release-qa",
+   "head_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
+   "created_at": "2026-12-01T07:26:10Z",
+   "age_days": 22.13,
+   "waiting_days": 13.1,
+   "first_review_at": "2026-12-05T07:59:14Z",
+   "last_review_at": "2026-12-10T08:10:28Z",
+   "your_last_review_at": "2026-12-10T08:10:28Z",
+   "your_last_review_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
+   "reviewers": [
+    "timmapuramreddy"
+   ],
+   "yours": true,
+   "ci": "none",
+   "additions": 26189,
+   "deletions": 573,
+   "mergeable": true,
+   "bucket": "escalate",
+   "you_queue": false
+  }
+ ],
+ "resolved": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 763,
+   "resolution": "merged",
+   "merged_at": "2026-12-23T00:16:57Z",
+   "closed_at": "2026-12-23T00:16:57Z",
+   "created_at": "2026-12-22T17:58:39Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 762,
+   "resolution": "merged",
+   "merged_at": "2026-12-23T00:13:36Z",
+   "closed_at": "2026-12-23T00:13:36Z",
+   "created_at": "2026-12-22T17:49:50Z"
+  }
+ ],
+ "errors": false
+}
