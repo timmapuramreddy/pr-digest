@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T10:37:07.844956+00:00",
+ "generated_at": "2026-12-23T18:01:46.893602+00:00",
  "prs": [
   {
    "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
@@ -11,8 +11,8 @@
    "base": "release-qa",
    "head_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
    "created_at": "2026-12-01T07:26:10Z",
-   "age_days": 22.13,
-   "waiting_days": 13.1,
+   "age_days": 22.44,
+   "waiting_days": 13.41,
    "first_review_at": "2026-12-05T07:59:14Z",
    "last_review_at": "2026-12-10T08:10:28Z",
    "your_last_review_at": "2026-12-10T08:10:28Z",
@@ -26,6 +26,84 @@
    "deletions": 573,
    "mergeable": true,
    "bucket": "escalate",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 771,
+   "title": "fix(edge_sync): replay a signed-out device's rejected events from admin (TIQ-I2365)",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-backend/pull/771",
+   "author": "timmapuramreddy",
+   "base": "develop",
+   "head_sha": "5e6817862767ed2213bd2e97e12005755189a9e0",
+   "created_at": "2026-12-23T16:30:17Z",
+   "age_days": 0.06,
+   "waiting_days": 0.06,
+   "first_review_at": "2026-12-23T16:36:47Z",
+   "last_review_at": "2026-12-23T16:36:47Z",
+   "your_last_review_at": "2026-12-23T16:36:47Z",
+   "your_last_review_sha": "5e6817862767ed2213bd2e97e12005755189a9e0",
+   "reviewers": [
+    "scikraft-eed"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 918,
+   "deletions": 41,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 770,
+   "title": "fix(sessions): keep phone-created Setup sessions for offline sync (TIQ-I2364)",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-backend/pull/770",
+   "author": "timmapuramreddy",
+   "base": "develop",
+   "head_sha": "36b0d464c85d51dd948094fa158f8ef5e0f0dcf1",
+   "created_at": "2026-12-23T16:12:26Z",
+   "age_days": 0.08,
+   "waiting_days": 0.07,
+   "first_review_at": "2026-12-23T16:19:04Z",
+   "last_review_at": "2026-12-23T16:19:04Z",
+   "your_last_review_at": "2026-12-23T16:19:04Z",
+   "your_last_review_sha": "36b0d464c85d51dd948094fa158f8ef5e0f0dcf1",
+   "reviewers": [
+    "scikraft-eed"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 512,
+   "deletions": 15,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 767,
+   "title": "[TIQ-I2362 \u2192 release/qa] chore: promote 19 develop PRs (#743..#766) with the sync outbox off",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-backend/pull/767",
+   "author": "timmapuramreddy",
+   "base": "release/qa",
+   "head_sha": "9bdfc0017e5d2f78ac4d7c69e4284bfe18c28131",
+   "created_at": "2026-12-23T12:02:58Z",
+   "age_days": 0.25,
+   "waiting_days": 0.24,
+   "first_review_at": "2026-12-23T12:11:22Z",
+   "last_review_at": "2026-12-23T12:11:22Z",
+   "your_last_review_at": "2026-12-23T12:11:22Z",
+   "your_last_review_sha": "9bdfc0017e5d2f78ac4d7c69e4284bfe18c28131",
+   "reviewers": [
+    "scikraft-eed"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 19697,
+   "deletions": 1365,
+   "mergeable": true,
+   "bucket": "fresh",
    "you_queue": false
   }
  ],
