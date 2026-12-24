@@ -6,21 +6,26 @@
    "you_queue": false
   },
   {
-   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend#771",
+   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend#774",
    "bucket": "fresh",
-   "you_queue": false
-  },
-  {
-   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend#770",
-   "bucket": "fresh",
-   "you_queue": false
+   "you_queue": true
   },
   {
    "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend#767",
    "bucket": "fresh",
    "you_queue": false
+  },
+  {
+   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend#784",
+   "bucket": "fresh",
+   "you_queue": true
+  },
+  {
+   "key": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile#385",
+   "bucket": "fresh",
+   "you_queue": true
   }
  ],
  "errors": false,
- "sent_at": "2026-12-23T18:01:46.893602+00:00"
+ "sent_at": "2026-12-24T10:46:21.076959+00:00"
 }
