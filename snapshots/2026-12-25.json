@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T10:54:50.911585+00:00",
+ "prs": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
+   "number": 305,
+   "title": "[Release \u2192 release-qa] chore: Promote release-dev to release-qa",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0/pull/305",
+   "author": "vignesh-9860",
+   "base": "release-qa",
+   "head_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
+   "created_at": "2026-12-01T07:26:10Z",
+   "age_days": 24.14,
+   "waiting_days": 15.11,
+   "first_review_at": "2026-12-05T07:59:14Z",
+   "last_review_at": "2026-12-10T08:10:28Z",
+   "your_last_review_at": "2026-12-10T08:10:28Z",
+   "your_last_review_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
+   "reviewers": [
+    "timmapuramreddy"
+   ],
+   "yours": true,
+   "ci": "none",
+   "additions": 26189,
+   "deletions": 573,
+   "mergeable": true,
+   "bucket": "escalate",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 767,
+   "title": "[TIQ-I2362 \u2192 release/qa] chore: promote 19 develop PRs (#743..#766) with the sync outbox off",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-backend/pull/767",
+   "author": "timmapuramreddy",
+   "base": "release/qa",
+   "head_sha": "9bdfc0017e5d2f78ac4d7c69e4284bfe18c28131",
+   "created_at": "2026-12-23T12:02:58Z",
+   "age_days": 1.95,
+   "waiting_days": 1.95,
+   "first_review_at": "2026-12-23T12:11:22Z",
+   "last_review_at": "2026-12-23T12:11:22Z",
+   "your_last_review_at": "2026-12-23T12:11:22Z",
+   "your_last_review_sha": "9bdfc0017e5d2f78ac4d7c69e4284bfe18c28131",
+   "reviewers": [
+    "scikraft-eed"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 19697,
+   "deletions": 1365,
+   "mergeable": true,
+   "bucket": "warm",
+   "you_queue": false
+  }
+ ],
+ "resolved": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 778,
+   "resolution": "merged",
+   "merged_at": "2026-12-24T22:59:16Z",
+   "closed_at": "2026-12-24T22:59:16Z",
+   "created_at": "2026-12-24T17:47:54Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 786,
+   "resolution": "merged",
+   "merged_at": "2026-12-24T18:10:55Z",
+   "closed_at": "2026-12-24T18:10:56Z",
+   "created_at": "2026-12-24T12:36:08Z"
+  }
+ ],
+ "errors": false
+}
