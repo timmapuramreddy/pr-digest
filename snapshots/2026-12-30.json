@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T11:01:21.948221+00:00",
+ "prs": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
+   "number": 305,
+   "title": "[Release \u2192 release-qa] chore: Promote release-dev to release-qa",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0/pull/305",
+   "author": "vignesh-9860",
+   "base": "release-qa",
+   "head_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
+   "created_at": "2026-12-01T07:26:10Z",
+   "age_days": 29.15,
+   "waiting_days": 20.12,
+   "first_review_at": "2026-12-05T07:59:14Z",
+   "last_review_at": "2026-12-10T08:10:28Z",
+   "your_last_review_at": "2026-12-10T08:10:28Z",
+   "your_last_review_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
+   "reviewers": [
+    "timmapuramreddy"
+   ],
+   "yours": true,
+   "ci": "none",
+   "additions": 26189,
+   "deletions": 573,
+   "mergeable": true,
+   "bucket": "escalate",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-backend",
+   "number": 797,
+   "title": "TIQ-I2384 fix: Track pause_reason to separate freeze from teacher-left pause",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-backend/pull/797",
+   "author": "timmapuramreddy",
+   "base": "develop",
+   "head_sha": "927811cf09725a07f0b41b1c16e9064c88b2f81a",
+   "created_at": "2026-12-30T10:56:22Z",
+   "age_days": 0.0,
+   "waiting_days": 0.0,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "scikraft-eed"
+   ],
+   "yours": false,
+   "ci": "pending",
+   "additions": 474,
+   "deletions": 19,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 389,
+   "title": "[TIQ-I2388] fix: Hold back the phone's quiz result while the server calculates",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-mobile/pull/389",
+   "author": "strat0-s",
+   "base": "bugfix/TIQ-I2388-calculating-results",
+   "head_sha": "c8eb9fbebbd5e43232b49b5737d29175017a974d",
+   "created_at": "2026-12-30T09:45:25Z",
+   "age_days": 0.05,
+   "waiting_days": 0.05,
+   "first_review_at": "2026-12-30T09:51:48Z",
+   "last_review_at": "2026-12-30T09:53:07Z",
+   "your_last_review_at": "2026-12-30T09:53:07Z",
+   "your_last_review_sha": "c8eb9fbebbd5e43232b49b5737d29175017a974d",
+   "reviewers": [],
+   "yours": false,
+   "ci": "success",
+   "additions": 60,
+   "deletions": 7,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  }
+ ],
+ "resolved": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 791,
+   "resolution": "merged",
+   "merged_at": "2026-12-30T06:53:57Z",
+   "closed_at": "2026-12-30T06:53:57Z",
+   "created_at": "2026-12-29T09:27:05Z"
+  }
+ ],
+ "errors": false
+}
