@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T11:23:03.699843+00:00",
+ "prs": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0",
+   "number": 305,
+   "title": "[Release \u2192 release-qa] chore: Promote release-dev to release-qa",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/xperimentor-backend-v3.0/pull/305",
+   "author": "vignesh-9860",
+   "base": "release-qa",
+   "head_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
+   "created_at": "2026-12-01T07:26:10Z",
+   "age_days": 30.16,
+   "waiting_days": 21.13,
+   "first_review_at": "2026-12-05T07:59:14Z",
+   "last_review_at": "2026-12-10T08:10:28Z",
+   "your_last_review_at": "2026-12-10T08:10:28Z",
+   "your_last_review_sha": "a5c6d4ab460c671cd5428dfdec547970e295686c",
+   "reviewers": [
+    "timmapuramreddy"
+   ],
+   "yours": true,
+   "ci": "none",
+   "additions": 26189,
+   "deletions": 573,
+   "mergeable": true,
+   "bucket": "escalate",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 404,
+   "title": "[TIQ-I2398 \u2192 release/dev] fix: Load the image resizer on Android for large photos",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-mobile/pull/404",
+   "author": "ajk-2409",
+   "base": "release/dev",
+   "head_sha": "ff00abf9205ea2854826bbd91664d0cb8638188c",
+   "created_at": "2026-12-31T11:21:25Z",
+   "age_days": 0.0,
+   "waiting_days": 0.0,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "strat0-s"
+   ],
+   "yours": false,
+   "ci": "pending",
+   "additions": 4,
+   "deletions": 1,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 402,
+   "title": "[TIQ-I2395 \u2192 release/qa] fix: Refresh live rating percentages when a student changes an answer",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-mobile/pull/402",
+   "author": "strat0-s",
+   "base": "release/qa",
+   "head_sha": "fdf640a33e8c46ed0e2317e9213642d1387390c4",
+   "created_at": "2026-12-31T09:57:25Z",
+   "age_days": 0.06,
+   "waiting_days": 0.06,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "ajk-2409"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 48,
+   "deletions": 0,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 401,
+   "title": "[TIQ-I2395 \u2192 release/dev] fix: Refresh live rating percentages when a student changes an answer",
+   "url": "https://github.com/Scikraft-Edu-Engg-Design/tiqer-standalone-mobile/pull/401",
+   "author": "strat0-s",
+   "base": "release/dev",
+   "head_sha": "94cc0a53c12c36d792f1f872a077f1500ff284e1",
+   "created_at": "2026-12-31T09:57:22Z",
+   "age_days": 0.06,
+   "waiting_days": 0.06,
+   "first_review_at": null,
+   "last_review_at": null,
+   "your_last_review_at": null,
+   "your_last_review_sha": null,
+   "reviewers": [
+    "ajk-2409"
+   ],
+   "yours": false,
+   "ci": "success",
+   "additions": 48,
+   "deletions": 0,
+   "mergeable": true,
+   "bucket": "fresh",
+   "you_queue": false
+  }
+ ],
+ "resolved": [
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 794,
+   "resolution": "merged",
+   "merged_at": "2026-12-31T05:06:07Z",
+   "closed_at": "2026-12-31T05:06:07Z",
+   "created_at": "2026-12-30T12:42:25Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 793,
+   "resolution": "merged",
+   "merged_at": "2026-12-31T05:06:03Z",
+   "closed_at": "2026-12-31T05:06:03Z",
+   "created_at": "2026-12-30T11:44:40Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-frontend",
+   "number": 792,
+   "resolution": "merged",
+   "merged_at": "2026-12-31T05:06:00Z",
+   "closed_at": "2026-12-31T05:06:00Z",
+   "created_at": "2026-12-30T11:19:35Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 391,
+   "resolution": "merged",
+   "merged_at": "2026-12-31T05:06:09Z",
+   "closed_at": "2026-12-31T05:06:09Z",
+   "created_at": "2026-12-30T12:42:29Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 390,
+   "resolution": "merged",
+   "merged_at": "2026-12-31T05:05:57Z",
+   "closed_at": "2026-12-31T05:05:57Z",
+   "created_at": "2026-12-30T11:06:29Z"
+  },
+  {
+   "repo": "Scikraft-Edu-Engg-Design/tiqer-standalone-mobile",
+   "number": 389,
+   "resolution": "merged",
+   "merged_at": "2026-12-31T05:05:55Z",
+   "closed_at": "2026-12-31T05:05:55Z",
+   "created_at": "2026-12-30T09:45:25Z"
+  }
+ ],
+ "errors": false
+}
